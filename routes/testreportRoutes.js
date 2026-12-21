@@ -8,7 +8,7 @@ const {
   getTestReportById,
   updateTestReport,
   deleteTestReport,
-} = require("../controllers/testReportController");
+} = require("../controllers/testreportController");
 
 // Create test report
 router.post("/",upload.single("document"), createTestReport);
