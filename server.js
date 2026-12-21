@@ -23,7 +23,7 @@ const patientRoutes = require("./routes/patientRoutes");
 const appointmentRoutes = require("./routes/appointmentRoutes");
 const chatRoutes = require("./routes/chatRoutes");
 const billingRoutes=require("./routes/billingRoutes");
-const testReportRoutes = require("./routes/testReportRoutes");
+const testReportRoutes = require("./routes/testreportRoutes");
 const prescriptionRoutes=require("./routes/prescriptionRoutes");
 
 // Mount routes with prefixes
